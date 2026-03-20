@@ -1,0 +1,42 @@
+.Moldura {
+    display: inline-block;
+    border: 1px solid #e920ce;
+    padding: 20px;
+    background-color: #610dcf;
+    border-radius: 4px;
+}
+
+.Botões {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.Botões li a {
+    display: block;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #f6f7f8;
+    background-color: #0c0c0c;
+    border: 1px solid #ffffff;
+    margin-left: -1px;
+    font-family: "FLAMINGO", sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.Botões li:first-child a {
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.Botões li:last-child a {
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.Botões li a:hover {
+    background-color: #b162a0;
+    color: #be0f8a;
+}
